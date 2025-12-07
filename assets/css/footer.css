@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.footer {
+    height: 250px;
+    gap:30px;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    flex-direction: column;
+}
+.icons{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.icons img{
+    width: 50px;
+    height: 50px;
+
+}
